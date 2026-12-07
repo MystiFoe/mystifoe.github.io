@@ -13,7 +13,7 @@ export const site = {
   resumeHref: "mailto:giritharanmani1@gmail.com?subject=Resume%20request",
   availability: "Open to product and engineering roles in Bengaluru",
   socials: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/mystifoe/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/giritharanmani/" },
     { label: "GitHub", href: "https://github.com/MystiFoe" },
     { label: "Kaggle", href: "https://www.kaggle.com/mystifoe77" },
   ],

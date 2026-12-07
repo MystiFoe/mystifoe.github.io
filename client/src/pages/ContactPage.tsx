@@ -206,7 +206,7 @@ export default function ContactPage() {
     { label: "Email", value: site.email, href: `mailto:${site.email}`, extra: <CopyEmail /> },
     { label: "Phone and WhatsApp", value: site.phone, href: site.phoneHref },
     { label: "Book a call", value: "calendly.com/giritharanmani1", href: site.calendly },
-    { label: "LinkedIn", value: "linkedin.com/in/mystifoe", href: site.socials[0].href },
+    { label: "LinkedIn", value: "linkedin.com/in/giritharanmani", href: site.socials[0].href },
   ];
 
   return (
